@@ -1,6 +1,6 @@
-# Indotech Transformers: Data Collection System
+# Industrial Data Collection System
 
-Indo Tech Transformers collects order data from inspectors, customers, the marketing team and the design team through one web form that people open by scanning a QR code. The internal team reviews every submission on a dashboard and exports it to Excel.
+A power transformer manufacturer collects order data from inspectors, customers, the marketing team and the design team through one web form that people open by scanning a QR code. The internal team reviews every submission on a dashboard and exports it to Excel.
 
 - Scan the QR code, pick your role (inspector, customer, marketing or design) and fill in that role's form.
 - Marketing and design entries are keyed by work order number. They cover PO and LOA numbers, contractors, vector group, frequency, winding material and more.
@@ -12,7 +12,7 @@ Indo Tech Transformers collects order data from inspectors, customers, the marke
 ## Quick start
 
 ```bash
-git clone https://github.com/KRISH-exe-29/indotech-transformers.git && cd indotech-transformers
+git clone https://github.com/KRISH-exe-29/industrial-data-system.git && cd industrial-data-system
 npm run install:all
 npm run dev            # API on http://localhost:3001
 npm run dev:client     # second terminal: forms on http://localhost:5173
